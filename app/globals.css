@@ -468,6 +468,291 @@ a:hover {
   color: #999;
 }
 
+/* Topic Detail */
+.topic-detail {
+  flex: 1;
+  min-width: 0;
+}
+
+.topic-content {
+  background: #fff;
+  border-radius: 4px;
+}
+
+.topic-header {
+  margin-bottom: 16px;
+}
+
+.topic-detail .topic-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.topic-info {
+  font-size: 13px;
+  color: #999;
+}
+
+.topic-node {
+  color: #365eqb;
+  font-weight: normal;
+}
+
+.topic-reply-info,
+.topic-views {
+  color: #999;
+}
+
+.topic-author-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.author-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 4px;
+}
+
+.author-name {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.topic-body {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.topic-body p {
+  margin: 0 0 16px;
+}
+
+.topic-body p:last-child {
+  margin-bottom: 0;
+}
+
+.topic-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  background: var(--gray-bg);
+  border: none;
+  border-radius: 3px;
+  font-size: 13px;
+  color: #666;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background: #e0e0e0;
+}
+
+.topic-footer {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.topic-share {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.share-label {
+  font-size: 13px;
+  color: #999;
+}
+
+.share-btn {
+  padding: 4px 8px;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  font-size: 12px;
+  color: #666;
+  cursor: pointer;
+}
+
+.share-btn:hover {
+  background: var(--gray-bg);
+}
+
+/* Reply List */
+.reply-list {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.reply-list-header {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.reply-list-header h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.reply-item {
+  display: flex;
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.reply-item:last-child {
+  border-bottom: none;
+}
+
+.reply-author {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 64px;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.reply-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+}
+
+.reply-username {
+  font-size: 12px;
+  color: #666;
+}
+
+.reply-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.reply-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.reply-floor {
+  font-size: 12px;
+  color: #999;
+  font-weight: bold;
+}
+
+.reply-time {
+  font-size: 12px;
+  color: #999;
+}
+
+.reply-body {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.reply-body p {
+  margin: 0 0 12px;
+}
+
+.reply-body p:last-child {
+  margin-bottom: 0;
+}
+
+.reply-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.reply-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  background: none;
+  border: none;
+  font-size: 12px;
+  color: #999;
+  cursor: pointer;
+}
+
+.reply-action-btn:hover {
+  color: #365eqb;
+}
+
+.like-count {
+  font-size: 12px;
+}
+
+/* Reply Form */
+.reply-form {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 16px;
+}
+
+.reply-form-header {
+  margin-bottom: 12px;
+}
+
+.reply-form-header h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.reply-form-login {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+.reply-form-login a {
+  color: #365eqb;
+}
+
+.reply-form-guest {
+  display: flex;
+  justify-content: center;
+}
+
+.guest-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  opacity: 0.5;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .main-inner {
@@ -480,5 +765,14 @@ a:hover {
 
   .navbar-menu {
     display: none;
+  }
+
+  .reply-author {
+    width: 48px;
+  }
+
+  .reply-avatar {
+    width: 40px;
+    height: 40px;
   }
 }

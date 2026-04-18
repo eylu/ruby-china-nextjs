@@ -17,7 +17,53 @@ export interface Topic {
   user: {
     id: number;
     login: string;
+    name: string;
     avatar_url: string;
+  };
+  body_html: string;
+  hits: number;
+  grade: string;
+  excellent: number;
+  abilities: {
+    update: boolean;
+    destroy: boolean;
+    ban: boolean;
+    normal: boolean;
+    excellent: boolean;
+    unexcellent: boolean;
+    close: boolean;
+    open: boolean;
+  };
+}
+
+export interface Reply {
+  id: number;
+  topic_id: number;
+  user_id: number;
+  created_at: string;
+  updated_at: string;
+  body: string;
+  body_html: string;
+  likes_count: number;
+  user: {
+    id: number;
+    login: string;
+    name: string;
+    avatar_url: string;
+  };
+  abilities: {
+    update: boolean;
+    destroy: boolean;
+  };
+}
+
+interface TopicDetailResponse {
+  topic: Topic;
+  replies: Reply[];
+  meta: {
+    followed: boolean;
+    liked: boolean;
+    favorited: boolean;
   };
 }
 
@@ -43,6 +89,20 @@ export const topicService = {
     }
 
     return response.data?.topics || [];
+  },
+
+  async getTopicDetail(id: number): Promise<{ topic: Topic; replies: Reply[] }> {
+    const endpoint = `/topics/${id}.json`;
+    const response = await api.get<TopicDetailResponse>(endpoint);
+
+    if (response.error) {
+      throw new Error(response.error);
+    }
+
+    return {
+      topic: response.data!.topic,
+      replies: response.data?.replies || [],
+    };
   },
 };
 

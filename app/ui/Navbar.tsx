@@ -9,7 +9,7 @@ export default function Navbar() {
       <div className="navbar-topic-inner">
         {topicFilters.map((item, index) => (
           <Link
-            key={item.href}
+            key={index}
             href={item.href}
             className={`navbar-topic-item ${index === 0 ? "active" : ""}`}
           >
